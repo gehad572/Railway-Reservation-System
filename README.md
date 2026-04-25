@@ -1,2 +1,14 @@
-# Railway-Reservation-System
-Railway Reservation System using SQL This project includes database design and implementation for a railway booking system. It supports ticket search, seat reservation, and user data management.
+# Railway Reservation System
+
+## 📌 Description
+This project is a database system designed for railway reservations using SQL.
+
+## ⚙️ Features
+- Ticket search
+- Seat reservation
+- User data management
+
+## 🛠️ Technologies Used
+- SQL
+- Database Design
+
